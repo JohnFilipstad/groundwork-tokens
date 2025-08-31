@@ -1,0 +1,56 @@
+/* ========================================================================
+   🌅 LIGHT MODE THEME (DEFAULT)
+   ========================================================================
+   Clean, bright interface with excellent contrast and readability.
+   Serves as the foundation for the entire color system.
+   ======================================================================== */
+
+:root {
+  /* --- Foundation Colors --- */
+  --color-body-base: hsl(0deg 0% 98%);           /* Near-white background base */
+  --color-body: var(--color-body-base);          /* Active background color */
+  --color-text: var(--color-text-on-light);     /* Primary text (dark on light) */
+  --color-text-inverse: var(--color-text-on-dark); /* Inverse text for dark surfaces */
+
+  /* --- State Colors --- */
+  --color-text-disabled: hsl(0deg 0% 0% / 0.38); /* Disabled text (38% opacity) */
+  --color-disabled: hsl(0, 0%, 90%);            /* Disabled element backgrounds */
+
+  /* --- Border Colors --- */
+  --border-color-subtle: hsl(0deg 0% 80%);    /* Darker borders for light theme */
+  --border-color-default: hsl(0deg 0% 70%);   /* Standard border color */
+  --border-color-strong: hsl(0deg 0% 60%);    /* Stronger border for emphasis */
+
+  /* --- Surface System (Layered Backgrounds) --- */
+  --color-surface-base: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 88%));
+  --color-surface: var(--color-surface-base);    /* Default surface color */
+  --color-surface-light: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 90%));
+  --color-surface-dark: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 82%));
+  --color-surface-hover: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 76%));
+  --color-surface-inverse: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 12%));
+
+  /* --- Link Colors --- */
+  --color-link: var(--color-primary-700);         /* Standard link color */
+  --color-link-hover: var(--color-primary-800);   /* Link hover state */
+  --color-link-visited: var(--color-secondary-500); /* Visited link color */
+
+  /* --- Shadow System (Light Mode) --- */
+  --color-shadow-base: hsl(var(--color-primary-h) 20% 40%);  /* Base shadow color (dynamic) */
+  --box-shadow-xs: 0 1px 2px hsl(var(--color-primary-h) 20% 40% / 0.08);
+  --box-shadow-s: 0 1px 3px hsl(var(--color-primary-h) 20% 40% / 0.12), 0 1px 2px hsl(var(--color-primary-h) 20% 40% / 0.08);
+  --box-shadow-m: 0 4px 6px hsl(var(--color-primary-h) 20% 40% / 0.1), 0 2px 4px hsl(var(--color-primary-h) 20% 40% / 0.08);
+  --box-shadow-l: 0 10px 15px hsl(var(--color-primary-h) 20% 40% / 0.1), 0 4px 6px hsl(var(--color-primary-h) 20% 40% / 0.09);
+  --box-shadow-xl: 0 20px 25px hsl(var(--color-primary-h) 20% 40% / 0.12), 0 8px 10px hsl(var(--color-primary-h) 20% 40% / 0.1);
+  --box-shadow-focus: 0 0 0 3px hsl(var(--color-primary-h) 80% 60% / 0.4);
+
+  /* --- Themed Surface Tints (Subtle Brand Integration) --- */
+  --color-surface-primary-tint: color-mix(in oklch, var(--color-primary) 6%, var(--color-body-base));
+  --color-surface-secondary-tint: color-mix(in oklch, var(--color-secondary) 6%, var(--color-body-base));
+  --color-surface-accent-tint: color-mix(in oklch, var(--color-accent) 6%, var(--color-body-base));
+  --color-surface-success-tint: color-mix(in oklch, var(--color-success) 6%, var(--color-body-base));
+  --color-surface-danger-tint: color-mix(in oklch, var(--color-danger) 6%, var(--color-body-base));
+  --color-surface-warning-tint: color-mix(in oklch, var(--color-warning) 6%, var(--color-body-base));
+  --color-surface-info-tint: color-mix(in oklch, var(--color-info) 6%, var(--color-body-base));
+  --color-surface-notice-tint: color-mix(in oklch, var(--color-notice) 6%, var(--color-body-base));
+  --color-surface-muted-tint: color-mix(in oklch, var(--color-muted) 6%, var(--color-body-base));
+}

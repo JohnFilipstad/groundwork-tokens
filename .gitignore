@@ -1,0 +1,34 @@
+# Node
+node_modules/
+.npm/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Editor & OS
+.idea/
+.vscode/
+.DS_Store
+.claudeignore
+Thumbs.db
+
+# Build outputs
+coverage/
+.tmp/
+.cache/
+
+
+# Env
+.env
+.env.*.local
+
+# Build artifacts
+/_admin/
+.claude/
+groundwork-tokens.code-workspace
+
+# Generated change dumps for summarization
+CODE_CHANGES_*.md

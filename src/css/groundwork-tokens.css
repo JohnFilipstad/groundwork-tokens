@@ -1,0 +1,58 @@
+/* ========================================================================
+   🏷️ GROUNDWORK TOKENS - SINGLE SOURCE OF TRUTH
+   ========================================================================
+
+   The foundational layer of the Groundwork vNext Design System. Every other
+   layer - Harmony, Flow, Atoms, Components - builds upon these tokens to create
+   a cohesive, themeable, accessible design ecosystem.
+
+   🎯 THE POWER OF TOKENS:
+   =====================
+   ✨ UNIVERSAL FOUNDATION - Every Groundwork layer uses these exact tokens
+   🎨 INSTANT THEMING - Change 3 brand colors, get 200+ coordinated variables
+   🌍 GLOBAL CONSISTENCY - One source of truth across all your projects
+   🔄 EFFORTLESS UPDATES - Update tokens once, cascade everywhere
+   🌙 BUILT-IN DARK MODE - Automatic light/dark theming with zero configuration
+   🌐 RTL/LTR READY - Logical properties and directional awareness baked in
+   ♿ ACCESSIBILITY FIRST - WCAG AA contrast ratios and reduced motion support
+
+   🏗️ ARCHITECTURE:
+   ================
+   STANDALONE POWER: Each layer can work independently with just tokens
+
+   Tokens Only           → Pure design system variables
+   Tokens + Harmony      → Beautiful semantic HTML styling
+   Tokens + Flow         → Flexible layout primitives
+   Tokens + Harmony + Flow → Complete class-less foundation
+   + Atoms               → Utility classes when needed
+   + Components          → Full UI component library
+
+   🎵 PHILOSOPHY:
+   =============
+   Your code should be music - clean, harmonious, and effortless to scale.
+   These tokens create the rhythm and harmony that flows through every layer,
+   ensuring your entire design system sings in perfect pitch.
+
+   WHAT'S INSIDE:
+   • Mathematical Typography Scale (responsive & accessible)
+   • Semantic Color System (auto-generating palettes from 3 brand colors)
+   • Consistent Spacing Rhythm (4px baseline grid)
+   • Elevation & Shadow System (theme-aware depth)
+   • Motion & Transition Standards (respecting user preferences)
+   • Focus & Accessibility Defaults (WCAG 2.1 AA compliance)
+   ======================================================================== */
+
+@import url("tokens/tokens-core.css");
+
+/* ========================================================================
+   📦 IMPORTS
+   ========================================================================
+   Imports the auto-generated foundational palettes and dynamic theme base.
+   ======================================================================== */
+@import url("tokens/tokens-colors.css");
+@import url("tokens/tokens-theme-base.css");
+@import url("tokens/tokens-typography.css");
+@import url("tokens/tokens-spacing.css");
+@import url("tokens/tokens-animation.css");
+@import url("tokens/tokens-light-theme.css");
+@import url("tokens/tokens-dark-theme.css");

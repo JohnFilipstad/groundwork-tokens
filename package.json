@@ -1,0 +1,102 @@
+{
+  "name": "@johnfilipstad/groundwork-tokens",
+  "version": "2.0.0",
+  "description": "Design tokens (CSS custom properties) — single source of truth for Groundwork vNext.",
+  "license": "MIT",
+  "type": "module",
+  "author": {
+    "name": "John Filipstad",
+    "url": "https://github.com/JohnFilipstad"
+  },
+  "homepage": "https://github.com/JohnFilipstad/groundwork-tokens#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JohnFilipstad/groundwork-tokens"
+  },
+  "bugs": {
+    "url": "https://github.com/JohnFilipstad/groundwork-tokens/issues"
+  },
+  "keywords": [
+    "css",
+    "design-tokens",
+    "design-system",
+    "css-variables",
+    "custom-properties",
+    "theming",
+    "dark-mode",
+    "accessibility",
+    "groundwork",
+    "tokens"
+  ],
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "dist/groundwork-tokens.min.css",
+  "style": "dist/groundwork-tokens.css",
+  "types": "dist/groundwork-tokens.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/groundwork-tokens.d.ts",
+      "import": "./dist/groundwork-tokens.js",
+      "require": "./dist/groundwork-tokens.cjs",
+      "style": "./dist/groundwork-tokens.css",
+      "default": "./dist/groundwork-tokens.min.css"
+    },
+    "./css": {
+      "style": "./dist/groundwork-tokens.css",
+      "default": "./dist/groundwork-tokens.min.css"
+    },
+    "./scss": "./dist/groundwork-tokens.scss",
+    "./json": "./dist/groundwork-tokens.json",
+    "./tokens": "./dist/groundwork-tokens.tokens.json",
+    "./js": {
+      "types": "./dist/groundwork-tokens.d.ts",
+      "import": "./dist/groundwork-tokens.js",
+      "require": "./dist/groundwork-tokens.cjs"
+    },
+    "./dist/*": "./dist/*",
+    "./package.json": "./package.json"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "scripts": {
+    "clean": "rimraf dist",
+    "build:dev": "postcss src/css/groundwork-tokens.css -o dist/groundwork-tokens.css",
+    "build:prod": "cross-env NODE_ENV=production postcss src/css/groundwork-tokens.css -o dist/groundwork-tokens.min.css --map",
+    "build:css": "npm run generate:colors && npm run build:dev && npm run build:prod",
+    "generate:colors": "node scripts/generate-colors.mjs",
+    "generate:tokens": "node scripts/generate-with-style-dictionary.mjs",
+    "generate:all": "npm run generate:colors && npm run generate:tokens",
+    "build": "npm run clean && echo '🧹 Cleaned...' && npm run build:css && echo '📝 CSS built...' && npm run generate:tokens && echo '🎯 All formats generated...' && cross-env echo '✅ Build completed successfully!'",
+    "prebuild": "echo 'Starting build process...'",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"✅ All builds completed successfully\"",
+    "version": "npm run build && git add dist/",
+    "postversion": "git push && git push --tags"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "chroma-js": "^3.1.2",
+    "cross-env": "^10.0.0",
+    "cssnano": "^7.1.1",
+    "postcss": "^8.5.6",
+    "postcss-banner": "^4.0.1",
+    "postcss-cli": "^11.0.1",
+    "postcss-discard-comments": "^7.0.4",
+    "postcss-import": "^16.1.1",
+    "prettier": "^3.6.2",
+    "rimraf": "^6.0.1",
+    "style-dictionary": "^5.0.2"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

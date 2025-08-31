@@ -1,0 +1,19 @@
+/* ========================================================================
+   📝 CORE SHARED TOKENS
+   ========================================================================
+   Foundation text colors that are shared across both light and dark themes.
+   These form the base of all text color decisions throughout the system.
+   ======================================================================== */
+
+:root {
+  /* ========================================================================
+     📝 CORE TEXT COLORS
+     ========================================================================
+     Two main text color options that are WCAG AA compliant when used on
+     either light or dark backgrounds. These form the foundation of all
+     text color decisions throughout the system.
+     ======================================================================== */
+
+  --color-text-on-dark: hsl(0deg 0% 100% / 0.87);    /* High contrast white text for dark backgrounds */
+  --color-text-on-light: hsl(0deg 0% 0% / 0.87);     /* High contrast black text for light backgrounds */
+}

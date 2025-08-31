@@ -1,0 +1,96 @@
+/* ========================================================================
+   🌙 DARK MODE THEME (OS PREFERENCE)
+   ========================================================================
+   Automatically activates when user's operating system is set to dark mode.
+   Provides a comfortable viewing experience in low-light conditions.
+   ======================================================================== */
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+
+    /* --- Foundation Colors --- */
+    --color-body-base: hsl(0deg 0% 8%);            /* Deep dark background */
+    --color-body: var(--color-body-base);          /* Active background color */
+    --color-text: var(--color-text-on-dark);      /* Primary text (light on dark) */
+    --color-text-inverse: var(--color-text-on-light); /* Inverse text for light surfaces */
+
+    /* --- State Colors --- */
+    --color-text-disabled: hsl(0deg 0% 100% / 0.38); /* Disabled text (38% opacity white) */
+    --color-disabled: hsl(0deg 0% 20%);             /* Disabled element backgrounds */
+
+    /* --- Border Colors --- */
+    --border-color-subtle: hsl(0deg 0% 25%);    /* Lighter borders for dark theme */
+    --border-color-default: hsl(0deg 0% 35%);   /* Standard border color */
+    --border-color-strong: hsl(0deg 0% 45%);    /* Stronger border for emphasis */
+
+    /* --- Surface System (Dark Layered Backgrounds) --- */
+    --color-surface-base: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 12%));
+    --color-surface: var(--color-surface-base);     /* Default surface color */
+    --color-surface-light: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 18%));
+    --color-surface-dark: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 10%));
+    --color-surface-hover: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 20%));
+    --color-surface-inverse: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 92%));
+
+    /* --- Link Colors (Brighter for Dark Backgrounds) --- */
+    --color-link: var(--color-primary-300);         /* Lighter link color for visibility */
+    --color-link-hover: var(--color-primary-300);   /* Consistent hover (brightness handled elsewhere) */
+    --color-link-visited: var(--color-secondary-300); /* Lighter visited links */
+
+    /* --- Shadow System (Dark Mode - More Prominent) --- */
+    --color-shadow-base: hsl(var(--color-primary-h) 20% 5%);  /* Deeper shadow color */
+    --box-shadow-xs: 0 1px 2px hsl(var(--color-primary-h) 20% 5% / 0.3);
+    --box-shadow-s: 0 1px 3px hsl(var(--color-primary-h) 20% 5% / 0.3), 0 1px 2px hsl(var(--color-primary-h) 20% 5% / 0.2);
+    --box-shadow-m: 0 4px 6px hsl(var(--color-primary-h) 20% 5% / 0.25), 0 2px 4px hsl(var(--color-primary-h) 20% 5% / 0.2);
+    --box-shadow-l: 0 10px 15px hsl(var(--color-primary-h) 20% 5% / 0.25), 0 4px 6px hsl(var(--color-primary-h) 20% 5% / 0.22);
+    --box-shadow-xl: 0 20px 25px hsl(var(--color-primary-h) 20% 5% / 0.25), 0 8px 10px hsl(var(--color-primary-h) 20% 5% / 0.22);
+    --box-shadow-focus: 0 0 0 3px hsl(var(--color-primary-h) 60% 50% / 0.6); /* More prominent focus ring */
+  }
+}
+
+/* ========================================================================
+   🌙 DARK MODE THEME (MANUAL OVERRIDE)
+   ========================================================================
+   Explicitly activates when data-theme="dark" is set on the html element.
+   This allows users to override their OS preference and manually toggle
+   between light and dark modes.
+   ======================================================================== */
+
+:root[data-theme="dark"] {
+
+  /* --- Foundation Colors --- */
+  --color-body-base: hsl(0deg 0% 8%);            /* Deep dark background */
+  --color-body: var(--color-body-base);          /* Active background color */
+  --color-text: var(--color-text-on-dark);      /* Primary text (light on dark) */
+  --color-text-inverse: var(--color-text-on-light); /* Inverse text for light surfaces */
+
+  /* --- State Colors --- */
+  --color-text-disabled: hsl(0deg 0% 100% / 0.38); /* Disabled text (38% opacity white) */
+  --color-disabled: hsl(0deg 0% 20%);             /* Disabled element backgrounds */
+
+  /* --- Border Colors --- */
+ --border-color-subtle: hsl(0deg 0% 25%);    /* Lighter borders for dark theme */
+ --border-color-default: hsl(0deg 0% 35%);   /* Standard border color */
+ --border-color-strong: hsl(0deg 0% 45%);    /* Stronger border for emphasis */
+
+  /* --- Surface System (Dark Layered Backgrounds) --- */
+  --color-surface-base: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 12%));
+  --color-surface: var(--color-surface-base);     /* Default surface color */
+  --color-surface-light: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 18%));
+  --color-surface-dark: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 10%));
+  --color-surface-hover: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 20%));
+  --color-surface-inverse: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 92%));
+
+  /* --- Link Colors (Brighter for Dark Backgrounds) --- */
+  --color-link: var(--color-primary-300);         /* Lighter link color for visibility */
+  --color-link-hover: var(--color-primary-300);   /* Consistent hover (brightness handled elsewhere) */
+  --color-link-visited: var(--color-secondary-300); /* Lighter visited links */
+
+  /* --- Shadow System (Dark Mode - More Prominent) --- */
+  --color-shadow-base: hsl(var(--color-primary-h) 20% 5%);  /* Deeper shadow color */
+  --box-shadow-xs: 0 1px 2px hsl(var(--color-primary-h) 20% 5% / 0.3);
+  --box-shadow-s: 0 1px 3px hsl(var(--color-primary-h) 20% 5% / 0.3), 0 1px 2px hsl(var(--color-primary-h) 20% 5% / 0.2);
+  --box-shadow-m: 0 4px 6px hsl(var(--color-primary-h) 20% 5% / 0.25), 0 2px 4px hsl(var(--color-primary-h) 20% 5% / 0.2);
+  --box-shadow-l: 0 10px 15px hsl(var(--color-primary-h) 20% 5% / 0.25), 0 4px 6px hsl(var(--color-primary-h) 20% 5% / 0.22);
+  --box-shadow-xl: 0 20px 25px hsl(var(--color-primary-h) 20% 5% / 0.25), 0 8px 10px hsl(var(--color-primary-h) 20% 5% / 0.22);
+  --box-shadow-focus: 0 0 0 3px hsl(var(--color-primary-h) 60% 50% / 0.6); /* More prominent focus ring */
+}

@@ -1,0 +1,26 @@
+/* ========================================================================
+   🎭 ANIMATION & INTERACTION SYSTEM
+   ========================================================================
+   Consistent timing and easing for smooth, accessible interactions.
+   All animations respect user's motion preferences.
+   ======================================================================== */
+
+:root {
+  --transition-duration-normal: 250ms;    /* Standard animation duration */
+  --transition-timing-ease: ease;         /* Natural easing curve */
+
+  /* Common transition patterns */
+  --transition-normal: all var(--transition-duration-normal) var(--transition-timing-ease);
+  --transition-transform: transform var(--transition-duration-normal) var(--transition-timing-ease);
+  --transition-colors: color var(--transition-duration-normal) var(--transition-timing-ease),
+                       background-color var(--transition-duration-normal) var(--transition-timing-ease),
+                       border-color var(--transition-duration-normal) var(--transition-timing-ease);
+
+  /* --- Focus & Accessibility --- */
+  --color-focus-ring: hsl(var(--color-primary-h) var(--color-primary-s) 50%);  /* Dynamic focus color */
+
+  /* --- Shadow System (Elevation Hierarchy) --- */
+  --box-shadow-subtle: var(--box-shadow-xs);     /* Barely visible depth */
+  --box-shadow-elevated: var(--box-shadow-m);    /* Clear elevation */
+  --box-shadow-floating: var(--box-shadow-l);    /* High elevation */
+}

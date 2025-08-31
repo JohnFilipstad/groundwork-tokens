@@ -1,0 +1,73 @@
+/* ========================================================================
+   🔤 TYPOGRAPHY SYSTEM
+   ========================================================================
+   Complete typography foundation including font families, modular scaling,
+   and responsive font sizing that adapts gracefully across all devices.
+   ======================================================================== */
+
+:root {
+  /* --- Font Family Stack --- */
+  --font-family-sans: "Groundwork Sans", system-ui, sans-serif;     /* Clean, modern sans-serif for UI */
+  --font-family-serif: "Groundwork Serif", ui-serif, serif;         /* Elegant serif for body text */
+  --font-family-mono: "Groundwork Mono", monaco, monospace;         /* Monospace for code */
+  --font-family: var(--font-family-serif);                          /* Default body font */
+  --font-family-headings: var(--font-family-sans);                  /* Default heading font */
+
+  /* --- Modular Scale Ratios (Musical Typography) --- */
+  --scale-minor-second: 1.067;      /* Subtle progression */
+  --scale-major-second: 1.125;      /* Gentle growth */
+  --scale-minor-third: 1.2;         /* Balanced harmony */
+  --scale-major-third: 1.25;        /* Classic proportion */
+  --scale-perfect-fourth: 1.333;    /* Musical harmony (recommended) */
+  --scale-augmented-fourth: 1.414;  /* Bold contrast */
+  --scale-perfect-fifth: 1.5;       /* Strong hierarchy */
+  --scale-golden-section: 1.618;    /* Natural beauty */
+  --scale-major-sixth: 1.667;       /* Dramatic scaling */
+  --scale-minor-seventh: 1.778;     /* High contrast */
+  --scale-major-seventh: 1.875;     /* Maximum drama */
+  --scale-octave: 2;                 /* Double progression */
+
+  /* --- Font Size System (Responsive + Modular) --- */
+  --scale-type: var(--scale-perfect-fourth);          /* Active scale ratio (perfect fourth) */
+  --font-size-scale-base: 1.6rem;                     /* Base size (16px at default zoom) */
+
+  /* Target sizes for desktop (used with viewport clamps to calculate responsive sizes) */
+  --font-size-m-target: var(--font-size-scale-base);                        /* = 1.600rem */
+  --font-size-l-target: calc(var(--font-size-m-target) * var(--scale-type)); /* = 2.133rem */
+  --font-size-xl-target: calc(var(--font-size-l-target) * var(--scale-type)); /* = 2.843rem */
+  --font-size-xxl-target: calc(var(--font-size-xl-target) * var(--scale-type)); /* = 3.790rem */
+  --font-size-xxxl-target: calc(var(--font-size-xxl-target) * var(--scale-type)); /* = 5.052rem */
+
+  /* Responsive font sizes (fluid scaling with viewport clamps) */
+  --font-size-m: clamp(1.5rem, 1rem + 0.5vw, var(--font-size-m-target));     /* Body text → 1.600rem */
+  --font-size-l: clamp(1.9rem, 1rem + 2vw, var(--font-size-l-target));       /* Large text → 2.133rem */
+  --font-size-xl: clamp(2.2rem, 1rem + 3vw, var(--font-size-xl-target));     /* Section headings → 2.843rem */
+  --font-size-xxl: clamp(2.8rem, 1rem + 4.5vw, var(--font-size-xxl-target)); /* Page headings → 3.790rem */
+  --font-size-xxxl: clamp(3.2rem, 1rem + 6.5vw, var(--font-size-xxxl-target)); /* Hero headings → 5.052rem */
+
+  /* Smaller sizes (calculated down from base) */
+  --font-size-s: calc(var(--font-size-m) / var(--scale-type));        /* Small text → 1.200rem */
+  --font-size-xs: calc(var(--font-size-s) / var(--scale-type));       /* Fine print → 0.900rem */
+
+  /* --- Font Weights (Semantic Naming) --- */
+  --font-weight-light: 300;        /* Subtle, elegant text */
+  --font-weight-normal: 400;       /* Default body weight */
+  --font-weight-medium: 500;       /* Slight emphasis */
+  --font-weight-semibold: 600;     /* Clear emphasis */
+  --font-weight-bold: 700;         /* Strong emphasis */
+  --font-weight-black: 900;        /* Maximum impact */
+
+  /* --- Letter Spacing (Optical Refinement) --- */
+  --letter-spacing-xs: -0.05em;    /* Tight tracking for large text */
+  --letter-spacing-s: -0.025em;    /* Subtle tightening */
+  --letter-spacing-m: 0;           /* Normal spacing */
+  --letter-spacing-l: 0.025em;     /* Slight opening */
+  --letter-spacing-xl: 0.05em;     /* Clear separation */
+  --letter-spacing-xxl: 0.075em;   /* Prominent spacing */
+  --letter-spacing-xxxl: 0.1em;    /* Maximum spacing */
+
+  /* --- Line Heights (Vertical Rhythm) --- */
+  --line-height-tight: calc(var(--line-height-normal) / var(--scale-type));   /* Compact text → 1.125 */
+  --line-height-normal: 1.5;                                                  /* Balanced readability */
+  --line-height-relaxed: calc(var(--line-height-normal) * var(--scale-type)); /* Generous spacing → 2.000 */
+}

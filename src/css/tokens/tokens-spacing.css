@@ -1,0 +1,43 @@
+/* ========================================================================
+   📐 SPACING & LAYOUT SYSTEM
+   ========================================================================
+   Consistent spacing scale that creates visual rhythm and hierarchy.
+   Based on a 4px baseline grid with exponential growth for larger spaces.
+   ======================================================================== */
+
+:root {
+  --spacing-0: 0;           /* No space */
+  --spacing-xs: 0.4rem;     /* 4px - Micro spacing */
+  --spacing-s: 0.8rem;      /* 8px - Small gaps */
+  --spacing-m: 1.6rem;      /* 16px - Standard spacing */
+  --spacing-l: 2.4rem;      /* 24px - Section spacing */
+  --spacing-xl: 3.2rem;     /* 32px - Large sections */
+  --spacing-xxl: 4.8rem;    /* 48px - Major sections */
+  --spacing-xxxl: 6.4rem;   /* 64px - Hero spacing */
+
+  /* --- Icon Sizing (Consistent Scale) --- */
+  --icon-size-s: 1.6rem;    /* Small icons (16px) */
+  --icon-size-m: 2.4rem;    /* Medium icons (24px) */
+  --icon-size-l: 3.2rem;    /* Large icons (32px) */
+
+  /* --- Border System --- */
+  --border-radius-xs: 0.2rem;     /* 2px - Subtle rounding */
+  --border-radius-s: 0.4rem;      /* 4px - Standard rounding */
+  --border-radius-m: 0.8rem;      /* 8px - Pronounced rounding */
+  --border-radius-l: 1.2rem;      /* 12px - Large rounding */
+  --border-radius-full: 9999px;   /* Perfect circles/pills */
+
+  --border-width-thin: 1px;       /* Fine borders */
+  --border-width-m: 2px;          /* Standard borders */
+  --border-width-thick: 4px;      /* Emphasis borders */
+
+  /* --- Layout Containers --- */
+  --content-width-s: 64rem;       /* 640px - Narrow content */
+  --content-width-m: 80rem;       /* 800px - Standard content */
+  --container-max-width: 132rem;  /* 1320px - Maximum layout width */
+
+  /* --- Z-Index Scale (Layering System) --- */
+  --z-index-dropdown: 1000;       /* Dropdown menus */
+  --z-index-modal: 1080;          /* Modal overlays */
+  --z-index-toast: 1100;          /* Notification toasts */
+}

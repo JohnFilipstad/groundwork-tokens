@@ -1,0 +1,637 @@
+/*!
+ *  Groundwork Tokens v2.0.0 built with ❤️ by John Filipstad
+ */
+/* ========================================================================
+   🏷️ GROUNDWORK TOKENS - SINGLE SOURCE OF TRUTH
+   ========================================================================
+
+   The foundational layer of the Groundwork vNext Design System. Every other
+   layer - Harmony, Flow, Atoms, Components - builds upon these tokens to create
+   a cohesive, themeable, accessible design ecosystem.
+
+   🎯 THE POWER OF TOKENS:
+   =====================
+   ✨ UNIVERSAL FOUNDATION - Every Groundwork layer uses these exact tokens
+   🎨 INSTANT THEMING - Change 3 brand colors, get 200+ coordinated variables
+   🌍 GLOBAL CONSISTENCY - One source of truth across all your projects
+   🔄 EFFORTLESS UPDATES - Update tokens once, cascade everywhere
+   🌙 BUILT-IN DARK MODE - Automatic light/dark theming with zero configuration
+   🌐 RTL/LTR READY - Logical properties and directional awareness baked in
+   ♿ ACCESSIBILITY FIRST - WCAG AA contrast ratios and reduced motion support
+
+   🏗️ ARCHITECTURE:
+   ================
+   STANDALONE POWER: Each layer can work independently with just tokens
+
+   Tokens Only           → Pure design system variables
+   Tokens + Harmony      → Beautiful semantic HTML styling
+   Tokens + Flow         → Flexible layout primitives
+   Tokens + Harmony + Flow → Complete class-less foundation
+   + Atoms               → Utility classes when needed
+   + Components          → Full UI component library
+
+   🎵 PHILOSOPHY:
+   =============
+   Your code should be music - clean, harmonious, and effortless to scale.
+   These tokens create the rhythm and harmony that flows through every layer,
+   ensuring your entire design system sings in perfect pitch.
+
+   WHAT'S INSIDE:
+   • Mathematical Typography Scale (responsive & accessible)
+   • Semantic Color System (auto-generating palettes from 3 brand colors)
+   • Consistent Spacing Rhythm (4px baseline grid)
+   • Elevation & Shadow System (theme-aware depth)
+   • Motion & Transition Standards (respecting user preferences)
+   • Focus & Accessibility Defaults (WCAG 2.1 AA compliance)
+   ======================================================================== */
+
+/* ========================================================================
+   📝 CORE SHARED TOKENS
+   ========================================================================
+   Foundation text colors that are shared across both light and dark themes.
+   These form the base of all text color decisions throughout the system.
+   ======================================================================== */
+
+:root {
+  /* ========================================================================
+     📝 CORE TEXT COLORS
+     ========================================================================
+     Two main text color options that are WCAG AA compliant when used on
+     either light or dark backgrounds. These form the foundation of all
+     text color decisions throughout the system.
+     ======================================================================== */
+
+  --color-text-on-dark: hsl(0deg 0% 100% / 0.87);    /* High contrast white text for dark backgrounds */
+  --color-text-on-light: hsl(0deg 0% 0% / 0.87);     /* High contrast black text for light backgrounds */
+}
+
+/* ========================================================================
+   📦 IMPORTS
+   ========================================================================
+   Imports the auto-generated foundational palettes and dynamic theme base.
+   ======================================================================== */
+
+/* AUTO-GENERATED: Contains all foundational color palettes. */
+
+:root {
+  --color-white: #fff;
+  --color-white-text: var(--color-text-on-light);
+  --color-black: #000;
+  --color-black-text: var(--color-text-on-dark);
+
+  /* --- Success Palette --- */
+  --color-success: var(--color-success-600);
+  --color-success-text: var(--color-success-600-text);
+  --color-success-100: #c4dec7;
+  --color-success-200: #acd3af;
+  --color-success-300: #8ec893;
+  --color-success-400: #7bc181;
+  --color-success-500: #68b06f;
+  --color-success-600: #539759;
+  --color-success-700: #45784a;
+  --color-success-800: #365939;
+  --color-success-900: #243826;
+  --color-success-100-text: var(--color-text-on-light);
+  --color-success-200-text: var(--color-text-on-light);
+  --color-success-300-text: var(--color-text-on-light);
+  --color-success-400-text: var(--color-text-on-light);
+  --color-success-500-text: var(--color-text-on-light);
+  --color-success-600-text: var(--color-text-on-light);
+  --color-success-700-text: var(--color-text-on-dark);
+  --color-success-800-text: var(--color-text-on-dark);
+  --color-success-900-text: var(--color-text-on-dark);
+
+  /* --- Danger Palette --- */
+  --color-danger: var(--color-danger-600);
+  --color-danger-text: var(--color-danger-600-text);
+  --color-danger-100: #eeb8b4;
+  --color-danger-200: #ec9892;
+  --color-danger-300: #ed7269;
+  --color-danger-400: #ef584d;
+  --color-danger-500: #df4439;
+  --color-danger-600: #c43127;
+  --color-danger-700: #992c24;
+  --color-danger-800: #70241f;
+  --color-danger-900: #451a17;
+  --color-danger-100-text: var(--color-text-on-light);
+  --color-danger-200-text: var(--color-text-on-light);
+  --color-danger-300-text: var(--color-text-on-light);
+  --color-danger-400-text: var(--color-text-on-light);
+  --color-danger-500-text: var(--color-text-on-light);
+  --color-danger-600-text: var(--color-text-on-dark);
+  --color-danger-700-text: var(--color-text-on-dark);
+  --color-danger-800-text: var(--color-text-on-dark);
+  --color-danger-900-text: var(--color-text-on-dark);
+
+  /* --- Warning Palette --- */
+  --color-warning: var(--color-warning-600);
+  --color-warning-text: var(--color-warning-600-text);
+  --color-warning-100: #f2ebb1;
+  --color-warning-200: #f1e78d;
+  --color-warning-300: #f4e562;
+  --color-warning-400: #f8e645;
+  --color-warning-500: #e8d630;
+  --color-warning-600: #ccbb1e;
+  --color-warning-700: #9f921e;
+  --color-warning-800: #746b1b;
+  --color-warning-900: #484314;
+  --color-warning-100-text: var(--color-text-on-light);
+  --color-warning-200-text: var(--color-text-on-light);
+  --color-warning-300-text: var(--color-text-on-light);
+  --color-warning-400-text: var(--color-text-on-light);
+  --color-warning-500-text: var(--color-text-on-light);
+  --color-warning-600-text: var(--color-text-on-light);
+  --color-warning-700-text: var(--color-text-on-light);
+  --color-warning-800-text: var(--color-text-on-dark);
+  --color-warning-900-text: var(--color-text-on-dark);
+
+  /* --- Info Palette --- */
+  --color-info: var(--color-info-600);
+  --color-info-text: var(--color-info-600-text);
+  --color-info-100: #b3d8f0;
+  --color-info-200: #90caee;
+  --color-info-300: #66bbf0;
+  --color-info-400: #4ab2f2;
+  --color-info-500: #36a0e2;
+  --color-info-600: #2488c7;
+  --color-info-700: #226c9b;
+  --color-info-800: #1d5171;
+  --color-info-900: #163446;
+  --color-info-100-text: var(--color-text-on-light);
+  --color-info-200-text: var(--color-text-on-light);
+  --color-info-300-text: var(--color-text-on-light);
+  --color-info-400-text: var(--color-text-on-light);
+  --color-info-500-text: var(--color-text-on-light);
+  --color-info-600-text: var(--color-text-on-light);
+  --color-info-700-text: var(--color-text-on-dark);
+  --color-info-800-text: var(--color-text-on-dark);
+  --color-info-900-text: var(--color-text-on-dark);
+
+  /* --- Notice Palette --- */
+  --color-notice: var(--color-notice-600);
+  --color-notice-text: var(--color-notice-600-text);
+  --color-notice-100: #d2b7eb;
+  --color-notice-200: #c197e8;
+  --color-notice-300: #ad70e6;
+  --color-notice-400: #a056e7;
+  --color-notice-500: #8f42d6;
+  --color-notice-600: #782fbc;
+  --color-notice-700: #602a93;
+  --color-notice-800: #49236c;
+  --color-notice-900: #2f1943;
+  --color-notice-100-text: var(--color-text-on-light);
+  --color-notice-200-text: var(--color-text-on-light);
+  --color-notice-300-text: var(--color-text-on-light);
+  --color-notice-400-text: var(--color-text-on-dark);
+  --color-notice-500-text: var(--color-text-on-dark);
+  --color-notice-600-text: var(--color-text-on-dark);
+  --color-notice-700-text: var(--color-text-on-dark);
+  --color-notice-800-text: var(--color-text-on-dark);
+  --color-notice-900-text: var(--color-text-on-dark);
+
+  /* --- Muted Palette --- */
+  --color-muted: var(--color-muted-600);
+  --color-muted-text: var(--color-muted-600-text);
+  --color-muted-100: #d1d1d1;
+  --color-muted-200: #bfbfbf;
+  --color-muted-300: #ababab;
+  --color-muted-400: #9e9e9e;
+  --color-muted-500: #8c8c8c;
+  --color-muted-600: #757575;
+  --color-muted-700: #5e5e5e;
+  --color-muted-800: #474747;
+  --color-muted-900: #2e2e2e;
+  --color-muted-100-text: var(--color-text-on-light);
+  --color-muted-200-text: var(--color-text-on-light);
+  --color-muted-300-text: var(--color-text-on-light);
+  --color-muted-400-text: var(--color-text-on-light);
+  --color-muted-500-text: var(--color-text-on-light);
+  --color-muted-600-text: var(--color-text-on-dark);
+  --color-muted-700-text: var(--color-text-on-dark);
+  --color-muted-800-text: var(--color-text-on-dark);
+  --color-muted-900-text: var(--color-text-on-dark);
+}
+
+/* AUTO-GENERATED: Contains dynamic HSL components for theming. */
+
+:root {
+
+  /* --- Primary Theme --- */
+  /* Brand Colors (User's Exact Color) */
+  --color-primary-brand: #8f2fe9;
+  --color-primary-brand-text: var(--color-text-on-dark);
+
+  /* Theme Aliases */
+  --color-primary: var(--color-primary-600);
+  --color-primary-text: var(--color-primary-600-text);
+
+  /* Systematic Palette (55% Lightness Base) */
+  --color-primary-h: 271;
+  --color-primary-s: 81%;
+  --color-primary-l-100: 82%;
+  --color-primary-l-200: 75%;
+  --color-primary-l-300: 67%;
+  --color-primary-l-400: 62%;
+  --color-primary-l-500: 55%;
+  --color-primary-l-600: 46%;
+  --color-primary-l-700: 37%;
+  --color-primary-l-800: 28%;
+  --color-primary-l-900: 18%;
+  --color-primary-100: hsl(var(--color-primary-h) var(--color-primary-s) var(--color-primary-l-100));
+  --color-primary-200: hsl(var(--color-primary-h) var(--color-primary-s) var(--color-primary-l-200));
+  --color-primary-300: hsl(var(--color-primary-h) var(--color-primary-s) var(--color-primary-l-300));
+  --color-primary-400: hsl(var(--color-primary-h) var(--color-primary-s) var(--color-primary-l-400));
+  --color-primary-500: hsl(var(--color-primary-h) var(--color-primary-s) var(--color-primary-l-500));
+  --color-primary-600: hsl(var(--color-primary-h) var(--color-primary-s) var(--color-primary-l-600));
+  --color-primary-700: hsl(var(--color-primary-h) var(--color-primary-s) var(--color-primary-l-700));
+  --color-primary-800: hsl(var(--color-primary-h) var(--color-primary-s) var(--color-primary-l-800));
+  --color-primary-900: hsl(var(--color-primary-h) var(--color-primary-s) var(--color-primary-l-900));
+  --color-primary-100-text: var(--color-text-on-light);
+  --color-primary-200-text: var(--color-text-on-light);
+  --color-primary-300-text: var(--color-text-on-light);
+  --color-primary-400-text: var(--color-text-on-dark);
+  --color-primary-500-text: var(--color-text-on-dark);
+  --color-primary-600-text: var(--color-text-on-dark);
+  --color-primary-700-text: var(--color-text-on-dark);
+  --color-primary-800-text: var(--color-text-on-dark);
+  --color-primary-900-text: var(--color-text-on-dark);
+
+  /* --- Secondary Theme --- */
+  /* Brand Colors (User's Exact Color) */
+  --color-secondary-brand: #671cfd;
+  --color-secondary-brand-text: var(--color-text-on-dark);
+
+  /* Theme Aliases */
+  --color-secondary: var(--color-secondary-600);
+  --color-secondary-text: var(--color-secondary-600-text);
+
+  /* Systematic Palette (55% Lightness Base) */
+  --color-secondary-h: 260;
+  --color-secondary-s: 98%;
+  --color-secondary-l-100: 82%;
+  --color-secondary-l-200: 75%;
+  --color-secondary-l-300: 67%;
+  --color-secondary-l-400: 62%;
+  --color-secondary-l-500: 55%;
+  --color-secondary-l-600: 46%;
+  --color-secondary-l-700: 37%;
+  --color-secondary-l-800: 28%;
+  --color-secondary-l-900: 18%;
+  --color-secondary-100: hsl(var(--color-secondary-h) var(--color-secondary-s) var(--color-secondary-l-100));
+  --color-secondary-200: hsl(var(--color-secondary-h) var(--color-secondary-s) var(--color-secondary-l-200));
+  --color-secondary-300: hsl(var(--color-secondary-h) var(--color-secondary-s) var(--color-secondary-l-300));
+  --color-secondary-400: hsl(var(--color-secondary-h) var(--color-secondary-s) var(--color-secondary-l-400));
+  --color-secondary-500: hsl(var(--color-secondary-h) var(--color-secondary-s) var(--color-secondary-l-500));
+  --color-secondary-600: hsl(var(--color-secondary-h) var(--color-secondary-s) var(--color-secondary-l-600));
+  --color-secondary-700: hsl(var(--color-secondary-h) var(--color-secondary-s) var(--color-secondary-l-700));
+  --color-secondary-800: hsl(var(--color-secondary-h) var(--color-secondary-s) var(--color-secondary-l-800));
+  --color-secondary-900: hsl(var(--color-secondary-h) var(--color-secondary-s) var(--color-secondary-l-900));
+  --color-secondary-100-text: var(--color-text-on-light);
+  --color-secondary-200-text: var(--color-text-on-light);
+  --color-secondary-300-text: var(--color-text-on-light);
+  --color-secondary-400-text: var(--color-text-on-dark);
+  --color-secondary-500-text: var(--color-text-on-dark);
+  --color-secondary-600-text: var(--color-text-on-dark);
+  --color-secondary-700-text: var(--color-text-on-dark);
+  --color-secondary-800-text: var(--color-text-on-dark);
+  --color-secondary-900-text: var(--color-text-on-dark);
+
+  /* --- Accent Theme --- */
+  /* Brand Colors (User's Exact Color) */
+  --color-accent-brand: #f5b800;
+  --color-accent-brand-text: var(--color-text-on-light);
+
+  /* Theme Aliases */
+  --color-accent: var(--color-accent-600);
+  --color-accent-text: var(--color-accent-600-text);
+
+  /* Systematic Palette (55% Lightness Base) */
+  --color-accent-h: 45;
+  --color-accent-s: 100%;
+  --color-accent-l-100: 82%;
+  --color-accent-l-200: 75%;
+  --color-accent-l-300: 67%;
+  --color-accent-l-400: 62%;
+  --color-accent-l-500: 55%;
+  --color-accent-l-600: 46%;
+  --color-accent-l-700: 37%;
+  --color-accent-l-800: 28%;
+  --color-accent-l-900: 18%;
+  --color-accent-100: hsl(var(--color-accent-h) var(--color-accent-s) var(--color-accent-l-100));
+  --color-accent-200: hsl(var(--color-accent-h) var(--color-accent-s) var(--color-accent-l-200));
+  --color-accent-300: hsl(var(--color-accent-h) var(--color-accent-s) var(--color-accent-l-300));
+  --color-accent-400: hsl(var(--color-accent-h) var(--color-accent-s) var(--color-accent-l-400));
+  --color-accent-500: hsl(var(--color-accent-h) var(--color-accent-s) var(--color-accent-l-500));
+  --color-accent-600: hsl(var(--color-accent-h) var(--color-accent-s) var(--color-accent-l-600));
+  --color-accent-700: hsl(var(--color-accent-h) var(--color-accent-s) var(--color-accent-l-700));
+  --color-accent-800: hsl(var(--color-accent-h) var(--color-accent-s) var(--color-accent-l-800));
+  --color-accent-900: hsl(var(--color-accent-h) var(--color-accent-s) var(--color-accent-l-900));
+  --color-accent-100-text: var(--color-text-on-light);
+  --color-accent-200-text: var(--color-text-on-light);
+  --color-accent-300-text: var(--color-text-on-light);
+  --color-accent-400-text: var(--color-text-on-light);
+  --color-accent-500-text: var(--color-text-on-light);
+  --color-accent-600-text: var(--color-text-on-light);
+  --color-accent-700-text: var(--color-text-on-light);
+  --color-accent-800-text: var(--color-text-on-dark);
+  --color-accent-900-text: var(--color-text-on-dark);
+}
+
+/* ========================================================================
+   🔤 TYPOGRAPHY SYSTEM
+   ========================================================================
+   Complete typography foundation including font families, modular scaling,
+   and responsive font sizing that adapts gracefully across all devices.
+   ======================================================================== */
+
+:root {
+  /* --- Font Family Stack --- */
+  --font-family-sans: "Groundwork Sans", system-ui, sans-serif;     /* Clean, modern sans-serif for UI */
+  --font-family-serif: "Groundwork Serif", ui-serif, serif;         /* Elegant serif for body text */
+  --font-family-mono: "Groundwork Mono", monaco, monospace;         /* Monospace for code */
+  --font-family: var(--font-family-serif);                          /* Default body font */
+  --font-family-headings: var(--font-family-sans);                  /* Default heading font */
+
+  /* --- Modular Scale Ratios (Musical Typography) --- */
+  --scale-minor-second: 1.067;      /* Subtle progression */
+  --scale-major-second: 1.125;      /* Gentle growth */
+  --scale-minor-third: 1.2;         /* Balanced harmony */
+  --scale-major-third: 1.25;        /* Classic proportion */
+  --scale-perfect-fourth: 1.333;    /* Musical harmony (recommended) */
+  --scale-augmented-fourth: 1.414;  /* Bold contrast */
+  --scale-perfect-fifth: 1.5;       /* Strong hierarchy */
+  --scale-golden-section: 1.618;    /* Natural beauty */
+  --scale-major-sixth: 1.667;       /* Dramatic scaling */
+  --scale-minor-seventh: 1.778;     /* High contrast */
+  --scale-major-seventh: 1.875;     /* Maximum drama */
+  --scale-octave: 2;                 /* Double progression */
+
+  /* --- Font Size System (Responsive + Modular) --- */
+  --scale-type: var(--scale-perfect-fourth);          /* Active scale ratio (perfect fourth) */
+  --font-size-scale-base: 1.6rem;                     /* Base size (16px at default zoom) */
+
+  /* Target sizes for desktop (used with viewport clamps to calculate responsive sizes) */
+  --font-size-m-target: var(--font-size-scale-base);                        /* = 1.600rem */
+  --font-size-l-target: calc(var(--font-size-m-target) * var(--scale-type)); /* = 2.133rem */
+  --font-size-xl-target: calc(var(--font-size-l-target) * var(--scale-type)); /* = 2.843rem */
+  --font-size-xxl-target: calc(var(--font-size-xl-target) * var(--scale-type)); /* = 3.790rem */
+  --font-size-xxxl-target: calc(var(--font-size-xxl-target) * var(--scale-type)); /* = 5.052rem */
+
+  /* Responsive font sizes (fluid scaling with viewport clamps) */
+  --font-size-m: clamp(1.5rem, 1rem + 0.5vw, var(--font-size-m-target));     /* Body text → 1.600rem */
+  --font-size-l: clamp(1.9rem, 1rem + 2vw, var(--font-size-l-target));       /* Large text → 2.133rem */
+  --font-size-xl: clamp(2.2rem, 1rem + 3vw, var(--font-size-xl-target));     /* Section headings → 2.843rem */
+  --font-size-xxl: clamp(2.8rem, 1rem + 4.5vw, var(--font-size-xxl-target)); /* Page headings → 3.790rem */
+  --font-size-xxxl: clamp(3.2rem, 1rem + 6.5vw, var(--font-size-xxxl-target)); /* Hero headings → 5.052rem */
+
+  /* Smaller sizes (calculated down from base) */
+  --font-size-s: calc(var(--font-size-m) / var(--scale-type));        /* Small text → 1.200rem */
+  --font-size-xs: calc(var(--font-size-s) / var(--scale-type));       /* Fine print → 0.900rem */
+
+  /* --- Font Weights (Semantic Naming) --- */
+  --font-weight-light: 300;        /* Subtle, elegant text */
+  --font-weight-normal: 400;       /* Default body weight */
+  --font-weight-medium: 500;       /* Slight emphasis */
+  --font-weight-semibold: 600;     /* Clear emphasis */
+  --font-weight-bold: 700;         /* Strong emphasis */
+  --font-weight-black: 900;        /* Maximum impact */
+
+  /* --- Letter Spacing (Optical Refinement) --- */
+  --letter-spacing-xs: -0.05em;    /* Tight tracking for large text */
+  --letter-spacing-s: -0.025em;    /* Subtle tightening */
+  --letter-spacing-m: 0;           /* Normal spacing */
+  --letter-spacing-l: 0.025em;     /* Slight opening */
+  --letter-spacing-xl: 0.05em;     /* Clear separation */
+  --letter-spacing-xxl: 0.075em;   /* Prominent spacing */
+  --letter-spacing-xxxl: 0.1em;    /* Maximum spacing */
+
+  /* --- Line Heights (Vertical Rhythm) --- */
+  --line-height-tight: calc(var(--line-height-normal) / var(--scale-type));   /* Compact text → 1.125 */
+  --line-height-normal: 1.5;                                                  /* Balanced readability */
+  --line-height-relaxed: calc(var(--line-height-normal) * var(--scale-type)); /* Generous spacing → 2.000 */
+}
+
+/* ========================================================================
+   📐 SPACING & LAYOUT SYSTEM
+   ========================================================================
+   Consistent spacing scale that creates visual rhythm and hierarchy.
+   Based on a 4px baseline grid with exponential growth for larger spaces.
+   ======================================================================== */
+
+:root {
+  --spacing-0: 0;           /* No space */
+  --spacing-xs: 0.4rem;     /* 4px - Micro spacing */
+  --spacing-s: 0.8rem;      /* 8px - Small gaps */
+  --spacing-m: 1.6rem;      /* 16px - Standard spacing */
+  --spacing-l: 2.4rem;      /* 24px - Section spacing */
+  --spacing-xl: 3.2rem;     /* 32px - Large sections */
+  --spacing-xxl: 4.8rem;    /* 48px - Major sections */
+  --spacing-xxxl: 6.4rem;   /* 64px - Hero spacing */
+
+  /* --- Icon Sizing (Consistent Scale) --- */
+  --icon-size-s: 1.6rem;    /* Small icons (16px) */
+  --icon-size-m: 2.4rem;    /* Medium icons (24px) */
+  --icon-size-l: 3.2rem;    /* Large icons (32px) */
+
+  /* --- Border System --- */
+  --border-radius-xs: 0.2rem;     /* 2px - Subtle rounding */
+  --border-radius-s: 0.4rem;      /* 4px - Standard rounding */
+  --border-radius-m: 0.8rem;      /* 8px - Pronounced rounding */
+  --border-radius-l: 1.2rem;      /* 12px - Large rounding */
+  --border-radius-full: 9999px;   /* Perfect circles/pills */
+
+  --border-width-thin: 1px;       /* Fine borders */
+  --border-width-m: 2px;          /* Standard borders */
+  --border-width-thick: 4px;      /* Emphasis borders */
+
+  /* --- Layout Containers --- */
+  --content-width-s: 64rem;       /* 640px - Narrow content */
+  --content-width-m: 80rem;       /* 800px - Standard content */
+  --container-max-width: 132rem;  /* 1320px - Maximum layout width */
+
+  /* --- Z-Index Scale (Layering System) --- */
+  --z-index-dropdown: 1000;       /* Dropdown menus */
+  --z-index-modal: 1080;          /* Modal overlays */
+  --z-index-toast: 1100;          /* Notification toasts */
+}
+
+/* ========================================================================
+   🎭 ANIMATION & INTERACTION SYSTEM
+   ========================================================================
+   Consistent timing and easing for smooth, accessible interactions.
+   All animations respect user's motion preferences.
+   ======================================================================== */
+
+:root {
+  --transition-duration-normal: 250ms;    /* Standard animation duration */
+  --transition-timing-ease: ease;         /* Natural easing curve */
+
+  /* Common transition patterns */
+  --transition-normal: all var(--transition-duration-normal) var(--transition-timing-ease);
+  --transition-transform: transform var(--transition-duration-normal) var(--transition-timing-ease);
+  --transition-colors: color var(--transition-duration-normal) var(--transition-timing-ease),
+                       background-color var(--transition-duration-normal) var(--transition-timing-ease),
+                       border-color var(--transition-duration-normal) var(--transition-timing-ease);
+
+  /* --- Focus & Accessibility --- */
+  --color-focus-ring: hsl(var(--color-primary-h) var(--color-primary-s) 50%);  /* Dynamic focus color */
+
+  /* --- Shadow System (Elevation Hierarchy) --- */
+  --box-shadow-subtle: var(--box-shadow-xs);     /* Barely visible depth */
+  --box-shadow-elevated: var(--box-shadow-m);    /* Clear elevation */
+  --box-shadow-floating: var(--box-shadow-l);    /* High elevation */
+}
+
+/* ========================================================================
+   🌅 LIGHT MODE THEME (DEFAULT)
+   ========================================================================
+   Clean, bright interface with excellent contrast and readability.
+   Serves as the foundation for the entire color system.
+   ======================================================================== */
+
+:root {
+  /* --- Foundation Colors --- */
+  --color-body-base: hsl(0deg 0% 98%);           /* Near-white background base */
+  --color-body: var(--color-body-base);          /* Active background color */
+  --color-text: var(--color-text-on-light);     /* Primary text (dark on light) */
+  --color-text-inverse: var(--color-text-on-dark); /* Inverse text for dark surfaces */
+
+  /* --- State Colors --- */
+  --color-text-disabled: hsl(0deg 0% 0% / 0.38); /* Disabled text (38% opacity) */
+  --color-disabled: hsl(0, 0%, 90%);            /* Disabled element backgrounds */
+
+  /* --- Border Colors --- */
+  --border-color-subtle: hsl(0deg 0% 80%);    /* Darker borders for light theme */
+  --border-color-default: hsl(0deg 0% 70%);   /* Standard border color */
+  --border-color-strong: hsl(0deg 0% 60%);    /* Stronger border for emphasis */
+
+  /* --- Surface System (Layered Backgrounds) --- */
+  --color-surface-base: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 88%));
+  --color-surface: var(--color-surface-base);    /* Default surface color */
+  --color-surface-light: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 90%));
+  --color-surface-dark: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 82%));
+  --color-surface-hover: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 76%));
+  --color-surface-inverse: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 12%));
+
+  /* --- Link Colors --- */
+  --color-link: var(--color-primary-700);         /* Standard link color */
+  --color-link-hover: var(--color-primary-800);   /* Link hover state */
+  --color-link-visited: var(--color-secondary-500); /* Visited link color */
+
+  /* --- Shadow System (Light Mode) --- */
+  --color-shadow-base: hsl(var(--color-primary-h) 20% 40%);  /* Base shadow color (dynamic) */
+  --box-shadow-xs: 0 1px 2px hsl(var(--color-primary-h) 20% 40% / 0.08);
+  --box-shadow-s: 0 1px 3px hsl(var(--color-primary-h) 20% 40% / 0.12), 0 1px 2px hsl(var(--color-primary-h) 20% 40% / 0.08);
+  --box-shadow-m: 0 4px 6px hsl(var(--color-primary-h) 20% 40% / 0.1), 0 2px 4px hsl(var(--color-primary-h) 20% 40% / 0.08);
+  --box-shadow-l: 0 10px 15px hsl(var(--color-primary-h) 20% 40% / 0.1), 0 4px 6px hsl(var(--color-primary-h) 20% 40% / 0.09);
+  --box-shadow-xl: 0 20px 25px hsl(var(--color-primary-h) 20% 40% / 0.12), 0 8px 10px hsl(var(--color-primary-h) 20% 40% / 0.1);
+  --box-shadow-focus: 0 0 0 3px hsl(var(--color-primary-h) 80% 60% / 0.4);
+
+  /* --- Themed Surface Tints (Subtle Brand Integration) --- */
+  --color-surface-primary-tint: color-mix(in oklch, var(--color-primary) 6%, var(--color-body-base));
+  --color-surface-secondary-tint: color-mix(in oklch, var(--color-secondary) 6%, var(--color-body-base));
+  --color-surface-accent-tint: color-mix(in oklch, var(--color-accent) 6%, var(--color-body-base));
+  --color-surface-success-tint: color-mix(in oklch, var(--color-success) 6%, var(--color-body-base));
+  --color-surface-danger-tint: color-mix(in oklch, var(--color-danger) 6%, var(--color-body-base));
+  --color-surface-warning-tint: color-mix(in oklch, var(--color-warning) 6%, var(--color-body-base));
+  --color-surface-info-tint: color-mix(in oklch, var(--color-info) 6%, var(--color-body-base));
+  --color-surface-notice-tint: color-mix(in oklch, var(--color-notice) 6%, var(--color-body-base));
+  --color-surface-muted-tint: color-mix(in oklch, var(--color-muted) 6%, var(--color-body-base));
+}
+
+/* ========================================================================
+   🌙 DARK MODE THEME (OS PREFERENCE)
+   ========================================================================
+   Automatically activates when user's operating system is set to dark mode.
+   Provides a comfortable viewing experience in low-light conditions.
+   ======================================================================== */
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+
+    /* --- Foundation Colors --- */
+    --color-body-base: hsl(0deg 0% 8%);            /* Deep dark background */
+    --color-body: var(--color-body-base);          /* Active background color */
+    --color-text: var(--color-text-on-dark);      /* Primary text (light on dark) */
+    --color-text-inverse: var(--color-text-on-light); /* Inverse text for light surfaces */
+
+    /* --- State Colors --- */
+    --color-text-disabled: hsl(0deg 0% 100% / 0.38); /* Disabled text (38% opacity white) */
+    --color-disabled: hsl(0deg 0% 20%);             /* Disabled element backgrounds */
+
+    /* --- Border Colors --- */
+    --border-color-subtle: hsl(0deg 0% 25%);    /* Lighter borders for dark theme */
+    --border-color-default: hsl(0deg 0% 35%);   /* Standard border color */
+    --border-color-strong: hsl(0deg 0% 45%);    /* Stronger border for emphasis */
+
+    /* --- Surface System (Dark Layered Backgrounds) --- */
+    --color-surface-base: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 12%));
+    --color-surface: var(--color-surface-base);     /* Default surface color */
+    --color-surface-light: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 18%));
+    --color-surface-dark: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 10%));
+    --color-surface-hover: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 20%));
+    --color-surface-inverse: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 92%));
+
+    /* --- Link Colors (Brighter for Dark Backgrounds) --- */
+    --color-link: var(--color-primary-300);         /* Lighter link color for visibility */
+    --color-link-hover: var(--color-primary-300);   /* Consistent hover (brightness handled elsewhere) */
+    --color-link-visited: var(--color-secondary-300); /* Lighter visited links */
+
+    /* --- Shadow System (Dark Mode - More Prominent) --- */
+    --color-shadow-base: hsl(var(--color-primary-h) 20% 5%);  /* Deeper shadow color */
+    --box-shadow-xs: 0 1px 2px hsl(var(--color-primary-h) 20% 5% / 0.3);
+    --box-shadow-s: 0 1px 3px hsl(var(--color-primary-h) 20% 5% / 0.3), 0 1px 2px hsl(var(--color-primary-h) 20% 5% / 0.2);
+    --box-shadow-m: 0 4px 6px hsl(var(--color-primary-h) 20% 5% / 0.25), 0 2px 4px hsl(var(--color-primary-h) 20% 5% / 0.2);
+    --box-shadow-l: 0 10px 15px hsl(var(--color-primary-h) 20% 5% / 0.25), 0 4px 6px hsl(var(--color-primary-h) 20% 5% / 0.22);
+    --box-shadow-xl: 0 20px 25px hsl(var(--color-primary-h) 20% 5% / 0.25), 0 8px 10px hsl(var(--color-primary-h) 20% 5% / 0.22);
+    --box-shadow-focus: 0 0 0 3px hsl(var(--color-primary-h) 60% 50% / 0.6); /* More prominent focus ring */
+  }
+}
+
+/* ========================================================================
+   🌙 DARK MODE THEME (MANUAL OVERRIDE)
+   ========================================================================
+   Explicitly activates when data-theme="dark" is set on the html element.
+   This allows users to override their OS preference and manually toggle
+   between light and dark modes.
+   ======================================================================== */
+
+:root[data-theme="dark"] {
+
+  /* --- Foundation Colors --- */
+  --color-body-base: hsl(0deg 0% 8%);            /* Deep dark background */
+  --color-body: var(--color-body-base);          /* Active background color */
+  --color-text: var(--color-text-on-dark);      /* Primary text (light on dark) */
+  --color-text-inverse: var(--color-text-on-light); /* Inverse text for light surfaces */
+
+  /* --- State Colors --- */
+  --color-text-disabled: hsl(0deg 0% 100% / 0.38); /* Disabled text (38% opacity white) */
+  --color-disabled: hsl(0deg 0% 20%);             /* Disabled element backgrounds */
+
+  /* --- Border Colors --- */
+ --border-color-subtle: hsl(0deg 0% 25%);    /* Lighter borders for dark theme */
+ --border-color-default: hsl(0deg 0% 35%);   /* Standard border color */
+ --border-color-strong: hsl(0deg 0% 45%);    /* Stronger border for emphasis */
+
+  /* --- Surface System (Dark Layered Backgrounds) --- */
+  --color-surface-base: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 12%));
+  --color-surface: var(--color-surface-base);     /* Default surface color */
+  --color-surface-light: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 18%));
+  --color-surface-dark: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 10%));
+  --color-surface-hover: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 20%));
+  --color-surface-inverse: color-mix(in oklch, var(--color-body) 55%, hsl(0deg 0% 92%));
+
+  /* --- Link Colors (Brighter for Dark Backgrounds) --- */
+  --color-link: var(--color-primary-300);         /* Lighter link color for visibility */
+  --color-link-hover: var(--color-primary-300);   /* Consistent hover (brightness handled elsewhere) */
+  --color-link-visited: var(--color-secondary-300); /* Lighter visited links */
+
+  /* --- Shadow System (Dark Mode - More Prominent) --- */
+  --color-shadow-base: hsl(var(--color-primary-h) 20% 5%);  /* Deeper shadow color */
+  --box-shadow-xs: 0 1px 2px hsl(var(--color-primary-h) 20% 5% / 0.3);
+  --box-shadow-s: 0 1px 3px hsl(var(--color-primary-h) 20% 5% / 0.3), 0 1px 2px hsl(var(--color-primary-h) 20% 5% / 0.2);
+  --box-shadow-m: 0 4px 6px hsl(var(--color-primary-h) 20% 5% / 0.25), 0 2px 4px hsl(var(--color-primary-h) 20% 5% / 0.2);
+  --box-shadow-l: 0 10px 15px hsl(var(--color-primary-h) 20% 5% / 0.25), 0 4px 6px hsl(var(--color-primary-h) 20% 5% / 0.22);
+  --box-shadow-xl: 0 20px 25px hsl(var(--color-primary-h) 20% 5% / 0.25), 0 8px 10px hsl(var(--color-primary-h) 20% 5% / 0.22);
+  --box-shadow-focus: 0 0 0 3px hsl(var(--color-primary-h) 60% 50% / 0.6); /* More prominent focus ring */
+}

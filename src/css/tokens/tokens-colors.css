@@ -1,0 +1,140 @@
+/* AUTO-GENERATED: Contains all foundational color palettes. */
+
+:root {
+  --color-white: #fff;
+  --color-white-text: var(--color-text-on-light);
+  --color-black: #000;
+  --color-black-text: var(--color-text-on-dark);
+
+  /* --- Success Palette --- */
+  --color-success: var(--color-success-600);
+  --color-success-text: var(--color-success-600-text);
+  --color-success-100: #c4dec7;
+  --color-success-200: #acd3af;
+  --color-success-300: #8ec893;
+  --color-success-400: #7bc181;
+  --color-success-500: #68b06f;
+  --color-success-600: #539759;
+  --color-success-700: #45784a;
+  --color-success-800: #365939;
+  --color-success-900: #243826;
+  --color-success-100-text: var(--color-text-on-light);
+  --color-success-200-text: var(--color-text-on-light);
+  --color-success-300-text: var(--color-text-on-light);
+  --color-success-400-text: var(--color-text-on-light);
+  --color-success-500-text: var(--color-text-on-light);
+  --color-success-600-text: var(--color-text-on-light);
+  --color-success-700-text: var(--color-text-on-dark);
+  --color-success-800-text: var(--color-text-on-dark);
+  --color-success-900-text: var(--color-text-on-dark);
+
+  /* --- Danger Palette --- */
+  --color-danger: var(--color-danger-600);
+  --color-danger-text: var(--color-danger-600-text);
+  --color-danger-100: #eeb8b4;
+  --color-danger-200: #ec9892;
+  --color-danger-300: #ed7269;
+  --color-danger-400: #ef584d;
+  --color-danger-500: #df4439;
+  --color-danger-600: #c43127;
+  --color-danger-700: #992c24;
+  --color-danger-800: #70241f;
+  --color-danger-900: #451a17;
+  --color-danger-100-text: var(--color-text-on-light);
+  --color-danger-200-text: var(--color-text-on-light);
+  --color-danger-300-text: var(--color-text-on-light);
+  --color-danger-400-text: var(--color-text-on-light);
+  --color-danger-500-text: var(--color-text-on-light);
+  --color-danger-600-text: var(--color-text-on-dark);
+  --color-danger-700-text: var(--color-text-on-dark);
+  --color-danger-800-text: var(--color-text-on-dark);
+  --color-danger-900-text: var(--color-text-on-dark);
+
+  /* --- Warning Palette --- */
+  --color-warning: var(--color-warning-600);
+  --color-warning-text: var(--color-warning-600-text);
+  --color-warning-100: #f2ebb1;
+  --color-warning-200: #f1e78d;
+  --color-warning-300: #f4e562;
+  --color-warning-400: #f8e645;
+  --color-warning-500: #e8d630;
+  --color-warning-600: #ccbb1e;
+  --color-warning-700: #9f921e;
+  --color-warning-800: #746b1b;
+  --color-warning-900: #484314;
+  --color-warning-100-text: var(--color-text-on-light);
+  --color-warning-200-text: var(--color-text-on-light);
+  --color-warning-300-text: var(--color-text-on-light);
+  --color-warning-400-text: var(--color-text-on-light);
+  --color-warning-500-text: var(--color-text-on-light);
+  --color-warning-600-text: var(--color-text-on-light);
+  --color-warning-700-text: var(--color-text-on-light);
+  --color-warning-800-text: var(--color-text-on-dark);
+  --color-warning-900-text: var(--color-text-on-dark);
+
+  /* --- Info Palette --- */
+  --color-info: var(--color-info-600);
+  --color-info-text: var(--color-info-600-text);
+  --color-info-100: #b3d8f0;
+  --color-info-200: #90caee;
+  --color-info-300: #66bbf0;
+  --color-info-400: #4ab2f2;
+  --color-info-500: #36a0e2;
+  --color-info-600: #2488c7;
+  --color-info-700: #226c9b;
+  --color-info-800: #1d5171;
+  --color-info-900: #163446;
+  --color-info-100-text: var(--color-text-on-light);
+  --color-info-200-text: var(--color-text-on-light);
+  --color-info-300-text: var(--color-text-on-light);
+  --color-info-400-text: var(--color-text-on-light);
+  --color-info-500-text: var(--color-text-on-light);
+  --color-info-600-text: var(--color-text-on-light);
+  --color-info-700-text: var(--color-text-on-dark);
+  --color-info-800-text: var(--color-text-on-dark);
+  --color-info-900-text: var(--color-text-on-dark);
+
+  /* --- Notice Palette --- */
+  --color-notice: var(--color-notice-600);
+  --color-notice-text: var(--color-notice-600-text);
+  --color-notice-100: #d2b7eb;
+  --color-notice-200: #c197e8;
+  --color-notice-300: #ad70e6;
+  --color-notice-400: #a056e7;
+  --color-notice-500: #8f42d6;
+  --color-notice-600: #782fbc;
+  --color-notice-700: #602a93;
+  --color-notice-800: #49236c;
+  --color-notice-900: #2f1943;
+  --color-notice-100-text: var(--color-text-on-light);
+  --color-notice-200-text: var(--color-text-on-light);
+  --color-notice-300-text: var(--color-text-on-light);
+  --color-notice-400-text: var(--color-text-on-dark);
+  --color-notice-500-text: var(--color-text-on-dark);
+  --color-notice-600-text: var(--color-text-on-dark);
+  --color-notice-700-text: var(--color-text-on-dark);
+  --color-notice-800-text: var(--color-text-on-dark);
+  --color-notice-900-text: var(--color-text-on-dark);
+
+  /* --- Muted Palette --- */
+  --color-muted: var(--color-muted-600);
+  --color-muted-text: var(--color-muted-600-text);
+  --color-muted-100: #d1d1d1;
+  --color-muted-200: #bfbfbf;
+  --color-muted-300: #ababab;
+  --color-muted-400: #9e9e9e;
+  --color-muted-500: #8c8c8c;
+  --color-muted-600: #757575;
+  --color-muted-700: #5e5e5e;
+  --color-muted-800: #474747;
+  --color-muted-900: #2e2e2e;
+  --color-muted-100-text: var(--color-text-on-light);
+  --color-muted-200-text: var(--color-text-on-light);
+  --color-muted-300-text: var(--color-text-on-light);
+  --color-muted-400-text: var(--color-text-on-light);
+  --color-muted-500-text: var(--color-text-on-light);
+  --color-muted-600-text: var(--color-text-on-dark);
+  --color-muted-700-text: var(--color-text-on-dark);
+  --color-muted-800-text: var(--color-text-on-dark);
+  --color-muted-900-text: var(--color-text-on-dark);
+}

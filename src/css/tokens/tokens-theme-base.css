@@ -1,0 +1,124 @@
+/* AUTO-GENERATED: Contains dynamic HSL components for theming. */
+
+:root {
+
+  /* --- Primary Theme --- */
+  /* Brand Colors (User's Exact Color) */
+  --color-primary-brand: #8f2fe9;
+  --color-primary-brand-text: var(--color-text-on-dark);
+
+  /* Theme Aliases */
+  --color-primary: var(--color-primary-600);
+  --color-primary-text: var(--color-primary-600-text);
+
+  /* Systematic Palette (55% Lightness Base) */
+  --color-primary-h: 271;
+  --color-primary-s: 81%;
+  --color-primary-l-100: 82%;
+  --color-primary-l-200: 75%;
+  --color-primary-l-300: 67%;
+  --color-primary-l-400: 62%;
+  --color-primary-l-500: 55%;
+  --color-primary-l-600: 46%;
+  --color-primary-l-700: 37%;
+  --color-primary-l-800: 28%;
+  --color-primary-l-900: 18%;
+  --color-primary-100: hsl(var(--color-primary-h) var(--color-primary-s) var(--color-primary-l-100));
+  --color-primary-200: hsl(var(--color-primary-h) var(--color-primary-s) var(--color-primary-l-200));
+  --color-primary-300: hsl(var(--color-primary-h) var(--color-primary-s) var(--color-primary-l-300));
+  --color-primary-400: hsl(var(--color-primary-h) var(--color-primary-s) var(--color-primary-l-400));
+  --color-primary-500: hsl(var(--color-primary-h) var(--color-primary-s) var(--color-primary-l-500));
+  --color-primary-600: hsl(var(--color-primary-h) var(--color-primary-s) var(--color-primary-l-600));
+  --color-primary-700: hsl(var(--color-primary-h) var(--color-primary-s) var(--color-primary-l-700));
+  --color-primary-800: hsl(var(--color-primary-h) var(--color-primary-s) var(--color-primary-l-800));
+  --color-primary-900: hsl(var(--color-primary-h) var(--color-primary-s) var(--color-primary-l-900));
+  --color-primary-100-text: var(--color-text-on-light);
+  --color-primary-200-text: var(--color-text-on-light);
+  --color-primary-300-text: var(--color-text-on-light);
+  --color-primary-400-text: var(--color-text-on-dark);
+  --color-primary-500-text: var(--color-text-on-dark);
+  --color-primary-600-text: var(--color-text-on-dark);
+  --color-primary-700-text: var(--color-text-on-dark);
+  --color-primary-800-text: var(--color-text-on-dark);
+  --color-primary-900-text: var(--color-text-on-dark);
+
+  /* --- Secondary Theme --- */
+  /* Brand Colors (User's Exact Color) */
+  --color-secondary-brand: #671cfd;
+  --color-secondary-brand-text: var(--color-text-on-dark);
+
+  /* Theme Aliases */
+  --color-secondary: var(--color-secondary-600);
+  --color-secondary-text: var(--color-secondary-600-text);
+
+  /* Systematic Palette (55% Lightness Base) */
+  --color-secondary-h: 260;
+  --color-secondary-s: 98%;
+  --color-secondary-l-100: 82%;
+  --color-secondary-l-200: 75%;
+  --color-secondary-l-300: 67%;
+  --color-secondary-l-400: 62%;
+  --color-secondary-l-500: 55%;
+  --color-secondary-l-600: 46%;
+  --color-secondary-l-700: 37%;
+  --color-secondary-l-800: 28%;
+  --color-secondary-l-900: 18%;
+  --color-secondary-100: hsl(var(--color-secondary-h) var(--color-secondary-s) var(--color-secondary-l-100));
+  --color-secondary-200: hsl(var(--color-secondary-h) var(--color-secondary-s) var(--color-secondary-l-200));
+  --color-secondary-300: hsl(var(--color-secondary-h) var(--color-secondary-s) var(--color-secondary-l-300));
+  --color-secondary-400: hsl(var(--color-secondary-h) var(--color-secondary-s) var(--color-secondary-l-400));
+  --color-secondary-500: hsl(var(--color-secondary-h) var(--color-secondary-s) var(--color-secondary-l-500));
+  --color-secondary-600: hsl(var(--color-secondary-h) var(--color-secondary-s) var(--color-secondary-l-600));
+  --color-secondary-700: hsl(var(--color-secondary-h) var(--color-secondary-s) var(--color-secondary-l-700));
+  --color-secondary-800: hsl(var(--color-secondary-h) var(--color-secondary-s) var(--color-secondary-l-800));
+  --color-secondary-900: hsl(var(--color-secondary-h) var(--color-secondary-s) var(--color-secondary-l-900));
+  --color-secondary-100-text: var(--color-text-on-light);
+  --color-secondary-200-text: var(--color-text-on-light);
+  --color-secondary-300-text: var(--color-text-on-light);
+  --color-secondary-400-text: var(--color-text-on-dark);
+  --color-secondary-500-text: var(--color-text-on-dark);
+  --color-secondary-600-text: var(--color-text-on-dark);
+  --color-secondary-700-text: var(--color-text-on-dark);
+  --color-secondary-800-text: var(--color-text-on-dark);
+  --color-secondary-900-text: var(--color-text-on-dark);
+
+  /* --- Accent Theme --- */
+  /* Brand Colors (User's Exact Color) */
+  --color-accent-brand: #f5b800;
+  --color-accent-brand-text: var(--color-text-on-light);
+
+  /* Theme Aliases */
+  --color-accent: var(--color-accent-600);
+  --color-accent-text: var(--color-accent-600-text);
+
+  /* Systematic Palette (55% Lightness Base) */
+  --color-accent-h: 45;
+  --color-accent-s: 100%;
+  --color-accent-l-100: 82%;
+  --color-accent-l-200: 75%;
+  --color-accent-l-300: 67%;
+  --color-accent-l-400: 62%;
+  --color-accent-l-500: 55%;
+  --color-accent-l-600: 46%;
+  --color-accent-l-700: 37%;
+  --color-accent-l-800: 28%;
+  --color-accent-l-900: 18%;
+  --color-accent-100: hsl(var(--color-accent-h) var(--color-accent-s) var(--color-accent-l-100));
+  --color-accent-200: hsl(var(--color-accent-h) var(--color-accent-s) var(--color-accent-l-200));
+  --color-accent-300: hsl(var(--color-accent-h) var(--color-accent-s) var(--color-accent-l-300));
+  --color-accent-400: hsl(var(--color-accent-h) var(--color-accent-s) var(--color-accent-l-400));
+  --color-accent-500: hsl(var(--color-accent-h) var(--color-accent-s) var(--color-accent-l-500));
+  --color-accent-600: hsl(var(--color-accent-h) var(--color-accent-s) var(--color-accent-l-600));
+  --color-accent-700: hsl(var(--color-accent-h) var(--color-accent-s) var(--color-accent-l-700));
+  --color-accent-800: hsl(var(--color-accent-h) var(--color-accent-s) var(--color-accent-l-800));
+  --color-accent-900: hsl(var(--color-accent-h) var(--color-accent-s) var(--color-accent-l-900));
+  --color-accent-100-text: var(--color-text-on-light);
+  --color-accent-200-text: var(--color-text-on-light);
+  --color-accent-300-text: var(--color-text-on-light);
+  --color-accent-400-text: var(--color-text-on-light);
+  --color-accent-500-text: var(--color-text-on-light);
+  --color-accent-600-text: var(--color-text-on-light);
+  --color-accent-700-text: var(--color-text-on-light);
+  --color-accent-800-text: var(--color-text-on-dark);
+  --color-accent-900-text: var(--color-text-on-dark);
+}
