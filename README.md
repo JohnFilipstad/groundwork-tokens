@@ -4,7 +4,7 @@
 
 Groundwork Tokens is the Single Source of Truth (SSOT) for the entire Groundwork vNext ecosystem. Every layer—from base styling to complex components—builds upon these carefully crafted design tokens to create cohesive, accessible, and beautiful web experiences.
 
-[![npm version](https://badge.fury.io/js/%40groundwork%2Ftokens.svg)](https://www.npmjs.com/package/@groundwork/tokens)
+[![npm version](https://badge.fury.io/js/@johnfilipstad%2Fgroundwork-tokens.svg)](https://badge.fury.io/js/@johnfilipstad%2Fgroundwork-tokens)
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 ---
